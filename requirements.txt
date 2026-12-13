@@ -6,3 +6,4 @@ torch==2.15.0
 transformers==4.57.6
 huggingface-hub==0.36.2
 gdown==6.4.2
+pandas==3.1.0
