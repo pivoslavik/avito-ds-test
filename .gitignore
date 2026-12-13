@@ -1,0 +1,10 @@
+# Исходные переписки и локальные предсказания
+*.zip
+*.csv
+data/
+.venv/
+__pycache__/
+.ruff_cache/
+.py
+# Векторы контекста исходных переписок
+.avito-embeddings.sqlite3*
